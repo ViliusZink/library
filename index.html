@@ -1,5 +1,3 @@
-<script src="script.js"></script>
-
 <!DOCTYPE html>
 <html lang="en">
     <head>
@@ -8,9 +6,24 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <meta charset="UTF-8">
-        <title>Calculator</title>
+        <title>Library</title>
     </head>
     <body>
+        <button id="addBook">ADD BOOK</button>
 
+        <div id="library"></div>
+        
+        <dialog id="dialog">
+            <h1>Put in book title, author, page number. Check the box if book is read.</h1>
+            <div class="inputs">
+                <input type="text" id="title" name="title" required>
+                <input type="text" id="author" name="author" required>
+                <input type="text" id="pages" name="pages" required>
+                <input type="checkbox" id="read">
+                <button id="save">SAVE</button>
+            </div>
+        </dialog>
+
+        <script src="script.js"></script>
     </body>
 </html>
